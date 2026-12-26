@@ -1,3 +1,4 @@
+<img width="1920" height="930" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/147f3734-8b3f-400c-b830-515614027ac2" />
 # ⚡ CodeCatalyst – Multi-Agent AI Repository Modernizer
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-https://code--catalyst--loqv.onrender.com-blue)](https://code-catalyst-loqv.onrender.com)
@@ -30,6 +31,7 @@ Built with a **zero-cost architecture** using open-source tools and Groq's free 
 | No transparency into AI decision-making | **Real-time WebSocket streaming** shows every agent's reasoning |
 
 ---
+<img width="1920" height="950" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/a374acb4-b189-4602-a0de-d560ae90a18a" />
 
 ## 🏗️ System Architecture
 
